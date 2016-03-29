@@ -15,3 +15,6 @@ Because Git allows you to have multiple remote repositories, it’s possible to 
 (Continuous integration server-Jenkins) Will be are designated maintainer
 
 https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow
+
+Git Release Management
+https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_campaign=blog_post_guide_release_management_for_small_teams&utm_medium=email&utm_source=blog_subscribers
